@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:51:25.022Z",
+  "updatedAt": "2026-12-27T13:04:33.872Z",
   "desktop": {
     "version": "1.0.13",
     "tag": "v1.0.13",
@@ -13,19 +13,19 @@
     "sha256": "1e0d251d97a8f6873e423fed73c32c49d2fb8060598da5c6a1dffe9c64a708ff"
   },
   "mobile": {
-    "version": "1.0.19",
-    "tag": "v1.0.19",
-    "publishedAt": "2026-12-27T12:51:25.022Z",
-    "notes": "## [1.0.19] - 2026-12-27 (Android)\n### Atualizações Instantâneas Dentro do App (Sem Telas do Sistema)\n- **Motor OTA nativo no Android (`OtaBundleManager`):** novas versões do app passam a ser baixadas, verificadas por **SHA-256** e aplicadas diretamente dentro do AminimA List em ~1–2 segundos — **sem abrir o instalador do Android e sem a tela de verificação de segurança da Xiaomi**.\n- **Rollback automático de segurança:** caso um pacote web falhe ao iniciar após uma atualização, o app reverte automaticamente para a versão anterior sem perder nenhum dado local.\n- **Pacote ~3× menor:** atualizações de interface e recursos baixam apenas o pacote web compacto (~1,3 MB) em vez do APK inteiro.",
-    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.19",
+    "version": "1.0.20",
+    "tag": "v1.0.20",
+    "publishedAt": "2026-12-27T13:04:33.872Z",
+    "notes": "## [1.0.20] - 2026-12-27 (Android · OTA)\n### Coluna Minimalista no Celular & Atalhos Sob Demanda\n- **Rodapé limpo só com `+` (`ColumnAddBar`):** removidos os 4 ícones fixos (`Grupo`, `Nota`, `Anexo`, `Link`) que ficavam sempre visíveis nas colunas do celular — voltando à filosofia limpa do AminimA List.\n- **Segurar `+` revela atalhos:** um toque no **`+`** cria tarefa na hora; segurar o **`+`** abre uma bandeja flutuante compacta com `Grupo`, `Nota`, `Anexo` e `Link` (e fecha ao tocar fora ou no `×`).\n- **Ações também no menu `···` da coluna (`MobileColumnMenu`):** `Grupo`, `Nota`, `Anexo` e `Link` também ficam organizados diretamente no menu da coluna.",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.20",
     "apkName": "AminimA-List-1.0.19.apk",
     "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.19/AminimA-List-1.0.19.apk",
     "size": 4827687,
     "sha256": "966a7be8a9535889ec7720c8e4c57915ec6b2c101af95af3859ddb8c0f292c52",
-    "webBundleName": "AminimA-List-web-1.0.19.zip",
-    "webBundleUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.19/AminimA-List-web-1.0.19.zip",
-    "webBundleSize": 1380418,
-    "webBundleSha256": "4ea78f7f1f859f04c73ad75094624465361ca6217a39b19cb6ef9e3366b7d911",
+    "webBundleName": "AminimA-List-web-1.0.20.zip",
+    "webBundleUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.20/AminimA-List-web-1.0.20.zip",
+    "webBundleSize": 1381056,
+    "webBundleSha256": "d06eed9e661f2e25d24b494e01bcaf69a4ffbb58b00addf3b4bff77e75e70a1c",
     "minNativeVersionCode": 119
   }
 }

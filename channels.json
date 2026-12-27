@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T06:01:22.120Z",
+  "updatedAt": "2026-12-27T10:56:24.652Z",
   "desktop": {
     "version": "1.0.13",
     "tag": "v1.0.13",
@@ -13,14 +13,14 @@
     "sha256": "1e0d251d97a8f6873e423fed73c32c49d2fb8060598da5c6a1dffe9c64a708ff"
   },
   "mobile": {
-    "version": "1.0.14",
-    "tag": "v1.0.14",
-    "publishedAt": "2026-12-27T06:01:22.120Z",
-    "notes": "## [1.0.14] - 2026-12-27 (Android)\n### Canais Independentes de Atualização (Mobile vs. Desktop) & Correção do Erro HTTP 403\n- **Canais separados para Android e Windows (`channels.json`):** atualizações exclusivas do celular (`--apk-only`) não notificam nem afetam o aplicativo de PC, e atualizações exclusivas do Windows (`--win-only`) não aparecem como pendentes no Android.\n- **Verificação via CDN sem limite de 60 req/h (`Erro HTTP 403` resolvido):** o verificador de atualizações no celular agora consulta o manifesto estático via CDN (`raw.githubusercontent.com`) em vez da API REST `api.github.com`, eliminando bloqueios `HTTP 403` em redes móveis (CGNAT) e Wi-Fi compartilhado.\n- **Desktop mantido em `1.0.13`:** o menu rápido experimental de desktop foi revertido ao menu minimalista original da versão `1.0.13`.",
-    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.14",
-    "apkName": "AminimA-List-1.0.14.apk",
-    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.14/AminimA-List-1.0.14.apk",
-    "size": 4812352,
-    "sha256": "7b505e36a09e66115fc384ed93424220349c8b4b84b63f3490e75fb1840cdc95"
+    "version": "1.0.15",
+    "tag": "v1.0.15",
+    "publishedAt": "2026-12-27T10:56:24.652Z",
+    "notes": "## [1.0.15] - 2026-12-27 (Android)\n### Navegação Estruturada, Avatar Limpo & Reorganização do Menu e Configurações\n- **Novo navegador `Projetos e páginas` em 2 abas (`Páginas` | `Projetos`):** substitui a nuvem confusa de pílulas por uma lista organizada com **pastas recolhíveis** de verdade (projetos indentados dentro da pasta), banner do projeto atual com botão **Trocar**, opções `⋯` em todos os projetos e criação de **+ Novo projeto** e **Nova pasta** reunidas no mesmo lugar.\n- **Pílula da barra em 2 linhas legíveis:** no modo **`Foco`**, a barra principal agora exibe o nome do **Projeto** acima da **Página**, evitando cortes como `FOCO - ... › Todas a...`.\n- **Fim da bolinha presa na foto de perfil:** removida a bolinha constante no avatar (apenas o sino `🔔` exibe alertas reais) e ajustada a recuperação automática do status de sincronização ao despertar o celular.\n- **Menu (`☰`) e `Configurações → Geral` agrupados sem duplicação:** o **`Menu`** ficou exclusivo para **Página atual** (`Colunas na tela: 1 coluna | Lado a lado`, `Nova coluna`, `Gerar colunas do mês`, `Cor de fundo`, `Excluir dias passados`), **Atalhos** (`Desfazer` e `Timers`) e acesso direto às **Configurações**. Já **Configurações → Geral** reúne **Conta e nuvem**, **Interface e navegação** (`Tema`, `Navegação`, `Posição da barra`, `Animações`) e **Notificações** de forma compacta em uma única tela.\n- **Desktop mantido em `1.0.13`:** todas as mudanças de layout são exclusivas da interface mobile/Android.",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.15",
+    "apkName": "AminimA-List-1.0.15.apk",
+    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.15/AminimA-List-1.0.15.apk",
+    "size": 4813819,
+    "sha256": "5c8511442cbb34a56dad9bbf843f7030da8821b7ce8657272eb5306b20d97f3b"
   }
 }

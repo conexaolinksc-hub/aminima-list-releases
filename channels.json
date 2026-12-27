@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27T06:01:22.120Z",
+  "desktop": {
+    "version": "1.0.13",
+    "tag": "v1.0.13",
+    "publishedAt": "2026-12-27T04:00:14Z",
+    "notes": "## [1.0.13] - 2026-12-27\n### Atualizações Automáticas (Windows e Android) & Diagnóstico Mobile\n- **Auto-updater diferencial no Windows (`electron-updater`):** o aplicativo desktop agora verifica novas versões automaticamente via GitHub Releases, baixa apenas o delta (`.blockmap`) com acompanhamento de progresso e instala a atualização com um clique ao reiniciar.\n- **Atualizador nativo in-app no Android (`AppUpdatePlugin`):** download direto do APK assinado dentro do aplicativo, verificação de integridade **SHA-256** antes da instalação, abertura segura via **`FileProvider`** e retomada automática após conceder permissão para instalar apps desconhecidos.\n- **Seção `Atualizações` e aviso discreto:** novo card **Atualizações** em **Configurações → Sistema** com versão atual, status, barra de progresso e botão de ação, além de alerta toast discreto quando uma nova versão está disponível (com indicador no ícone da aba `Sistema`).\n- **Pipeline de publicação (`npm run release:publish`):** script automatizado para publicar instaladores Windows (`.exe`, `.blockmap`, `latest.yml`), APK Android (`.apk`) e manifesto (`release-manifest.json`) no repositório público exclusivo de releases.\n- **Correção no diagnóstico mobile (`selfDiagnostics.ts`):** anexos exclusivos do PC (`vid-*` e `file-*`) não disparam mais falso alerta âmbar no celular, sendo contabilizados separadamente como `só no PC`.",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.13",
+    "exeName": "AminimA-List-Setup-1.0.13.exe",
+    "exeUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.13/AminimA-List-Setup-1.0.13.exe",
+    "size": 85296398,
+    "sha256": "1e0d251d97a8f6873e423fed73c32c49d2fb8060598da5c6a1dffe9c64a708ff"
+  },
+  "mobile": {
+    "version": "1.0.14",
+    "tag": "v1.0.14",
+    "publishedAt": "2026-12-27T06:01:22.120Z",
+    "notes": "## [1.0.14] - 2026-12-27 (Android)\n### Canais Independentes de Atualização (Mobile vs. Desktop) & Correção do Erro HTTP 403\n- **Canais separados para Android e Windows (`channels.json`):** atualizações exclusivas do celular (`--apk-only`) não notificam nem afetam o aplicativo de PC, e atualizações exclusivas do Windows (`--win-only`) não aparecem como pendentes no Android.\n- **Verificação via CDN sem limite de 60 req/h (`Erro HTTP 403` resolvido):** o verificador de atualizações no celular agora consulta o manifesto estático via CDN (`raw.githubusercontent.com`) em vez da API REST `api.github.com`, eliminando bloqueios `HTTP 403` em redes móveis (CGNAT) e Wi-Fi compartilhado.\n- **Desktop mantido em `1.0.13`:** o menu rápido experimental de desktop foi revertido ao menu minimalista original da versão `1.0.13`.",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.14",
+    "apkName": "AminimA-List-1.0.14.apk",
+    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.14/AminimA-List-1.0.14.apk",
+    "size": 4812352,
+    "sha256": "7b505e36a09e66115fc384ed93424220349c8b4b84b63f3490e75fb1840cdc95"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:03:08.993Z",
+  "updatedAt": "2026-12-27T12:16:49.233Z",
   "desktop": {
     "version": "1.0.13",
     "tag": "v1.0.13",
@@ -13,14 +13,14 @@
     "sha256": "1e0d251d97a8f6873e423fed73c32c49d2fb8060598da5c6a1dffe9c64a708ff"
   },
   "mobile": {
-    "version": "1.0.17",
-    "tag": "v1.0.17",
-    "publishedAt": "2026-12-27T12:03:08.993Z",
-    "notes": "## [1.0.17] - 2026-12-27 (Android)\n### Rodapé de Coluna por Ícones & Recuperação de Sessão Expirada\n- **Novo rodapé das colunas no celular (`ColumnAddBar`):** a barra de texto corrido `+ Nova tarefa | ···` deu lugar a um rodapé limpo sem borda, com **4 ícones discretos** à esquerda (Grupo, Nota, Anexo e Link) e um botão circular verde **`+`** à direita para criar nova tarefa com 1 toque.\n- **Grupos vazios sem texto corrido:** grupos sem cards no celular agora exibem um botão discreto centralizado com **`+`** no lugar do texto `\"Adicionar tarefa\"`.\n- **Recuperação de sessão na nuvem (`CloudSyncPopover` + `cloudAuthAndBoards`):** tenta renovar a sessão automaticamente ao receber `permission denied` / `42501` e, caso a sessão tenha expirado de vez, exibe **`Sessão expirada`** com botão direto **`Entrar novamente`** (sem perder nenhum dado local).",
-    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.17",
-    "apkName": "AminimA-List-1.0.17.apk",
-    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.17/AminimA-List-1.0.17.apk",
-    "size": 4820847,
-    "sha256": "2ed0069bd250ea353c2a154d54191d007a2d14dba40055f920d77ada39f72af7"
+    "version": "1.0.18",
+    "tag": "v1.0.18",
+    "publishedAt": "2026-12-27T12:16:49.233Z",
+    "notes": "## [1.0.18] - 2026-12-27 (Android)\n### Atualização Ativa com Confirmação & Fluxo `Reconectar`\n- **Confirmação ativa de atualizações (`AppUpdatePromptModal`):** ao detectar nova versão, o app abre um diálogo claro com destaques da versão e botões **Depois** / **Atualizar agora**, acompanhando o download em tempo real.\n- **Detecção imediata e limpeza de pacotes antigos:** consulta priorizada pela API do GitHub (com fallback automático para CDN), checagem ao retornar ao app ou recuperar conexão e validação/limpeza de APKs antigos no cache do Android.\n- **Sincronização `Reconectar` no celular (`UserMenu`):** sessões expiradas na nuvem exibem o selo **Reconectar** (em vez de `Erro` genérico), abrindo diretamente a opção de entrar novamente sem perder dados locais.",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.18",
+    "apkName": "AminimA-List-1.0.18.apk",
+    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.18/AminimA-List-1.0.18.apk",
+    "size": 4823086,
+    "sha256": "cc144dca027f11ec0af0b844ebaf9d1db2aaa8e0caebff30e6875501a0c8f7b1"
   }
 }

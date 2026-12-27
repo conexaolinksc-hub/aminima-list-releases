@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T11:28:02.739Z",
+  "updatedAt": "2026-12-27T12:03:08.993Z",
   "desktop": {
     "version": "1.0.13",
     "tag": "v1.0.13",
@@ -13,14 +13,14 @@
     "sha256": "1e0d251d97a8f6873e423fed73c32c49d2fb8060598da5c6a1dffe9c64a708ff"
   },
   "mobile": {
-    "version": "1.0.16",
-    "tag": "v1.0.16",
-    "publishedAt": "2026-12-27T11:28:02.739Z",
-    "notes": "## [1.0.16] - 2026-12-27 (Android)\n### Design Visual Orientado a Ícones no Mobile & Renovação Automática de Sessão na Nuvem\n- **Navegação `Projetos e páginas` e `Menu` / `UserMenu` orientados a ícones:** abas segmentadas com ícones e contadores, barra compacta de projeto ativo e pílulas de ação rápidas em **`Projetos e páginas`**; **`Menu`** mobile com dock rápido de 5 ícones, paleta inline de 6 cores e tiles compactos (`Coluna`, `Mês`, dias passados); **`UserMenu`** com cartão de perfil compacto e barra horizontal de 4 ações (`Nuvem`, `Conta`, `Travar`, `Sair`).\n- **Menus de contexto mobile compactos (`Card`, `Coluna`, `Grupo`, `Projeto`, `Página`, `Pasta`):** barra superior de ações rápidas com ícones, seleção inline de cor e prioridade, tiles de destino e chips de grupo sem listas extensas.\n- **`Configurações` mobile enxuta (`Geral`, `Backup`, `Sistema`):** cabeçalhos redundantes ocultados no celular, cartão de conta com status por ícone e botão circular de sincronização, toggles visuais por ícone, linha compacta de alertas, botões compactos de exportação/snapshots, faixa de saúde em 4 colunas e diagnósticos em 3 colunas (`.md`, `.json`, copiar).\n- **Renovação automática de JWT expirado no Supabase:** renovação única via `refreshSession()` com nova tentativa automática nas operações de leitura/gravação da nuvem e normalização de erros de rede ao acordar o celular.\n- **Desktop mantido em `1.0.13`:** todas as mudanças de layout são exclusivas da interface mobile/Android.",
-    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.16",
-    "apkName": "AminimA-List-1.0.16.apk",
-    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.16/AminimA-List-1.0.16.apk",
-    "size": 4820786,
-    "sha256": "c9ca33ad76134981f914b5d19a2d0916724ca52bb55da8e831bd0bc143eaf763"
+    "version": "1.0.17",
+    "tag": "v1.0.17",
+    "publishedAt": "2026-12-27T12:03:08.993Z",
+    "notes": "## [1.0.17] - 2026-12-27 (Android)\n### Rodapé de Coluna por Ícones & Recuperação de Sessão Expirada\n- **Novo rodapé das colunas no celular (`ColumnAddBar`):** a barra de texto corrido `+ Nova tarefa | ···` deu lugar a um rodapé limpo sem borda, com **4 ícones discretos** à esquerda (Grupo, Nota, Anexo e Link) e um botão circular verde **`+`** à direita para criar nova tarefa com 1 toque.\n- **Grupos vazios sem texto corrido:** grupos sem cards no celular agora exibem um botão discreto centralizado com **`+`** no lugar do texto `\"Adicionar tarefa\"`.\n- **Recuperação de sessão na nuvem (`CloudSyncPopover` + `cloudAuthAndBoards`):** tenta renovar a sessão automaticamente ao receber `permission denied` / `42501` e, caso a sessão tenha expirado de vez, exibe **`Sessão expirada`** com botão direto **`Entrar novamente`** (sem perder nenhum dado local).",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.17",
+    "apkName": "AminimA-List-1.0.17.apk",
+    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.17/AminimA-List-1.0.17.apk",
+    "size": 4820847,
+    "sha256": "2ed0069bd250ea353c2a154d54191d007a2d14dba40055f920d77ada39f72af7"
   }
 }

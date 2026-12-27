@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T18:05:43.483Z",
+  "updatedAt": "2026-12-27T18:41:27.270Z",
   "desktop": {
     "version": "1.0.13",
     "tag": "v1.0.13",
@@ -13,19 +13,19 @@
     "sha256": "1e0d251d97a8f6873e423fed73c32c49d2fb8060598da5c6a1dffe9c64a708ff"
   },
   "mobile": {
-    "version": "1.0.21",
-    "tag": "v1.0.21",
-    "publishedAt": "2026-12-27T18:05:43.483Z",
-    "notes": "## [1.0.21] - 2026-12-27 (Android · OTA)\n### Hierarquia Visual, Escala Tipográfica & Respiro no Mobile\n- **Hierarquia restaurada (Coluna → Grupo → Tarefa):** título do dia em `20px` Bold, cabeçalhos de grupo em `15.5px` SemiBold de alto contraste (mesmo recolhidos) e tarefas filhas em `14px` Regular mais suave — mantendo o visual calmo do AminimA List.\n- **Contadores padronizados e checkbox mais leve:** total do dia afastado (`8px`) em pílula translúcida (`12px` SemiBold) igual aos badges dos grupos (`11.5px` SemiBold), ícones auxiliares discretos (`16px`), checkbox circular `19px` com borda `1.5px` e padding enxuto (`10px × 12px`).\n- **Seletor de contexto com mais respiro:** pílula `FOCO` com rótulo superior `10px` SemiBold em caixa alta (`tracking 0.06em`), valor principal `13.5px` Medium e maior folga vertical.",
-    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.21",
+    "version": "1.0.22",
+    "tag": "v1.0.22",
+    "publishedAt": "2026-12-27T18:41:27.270Z",
+    "notes": "## [1.0.22] - 2026-12-27 (Android · OTA)\n### Cabeçalho Ainda Mais Limpo & Post-its Dentro de Grupos\n- **Removido indicador de quantidade de colunas (`13 / 17` / pontos):** topo do quadro mobile ficou totalmente silencioso acima do card do dia.\n- **Removido contador de cards do título da coluna:** apenas o título limpo (ex.: `Dom - 27/12`), alinhado ao visual minimalista do Desktop.\n- **Post-its dentro de grupos:** agora você pode criar Post-its diretamente dentro de qualquer grupo — pelo menu **`···`** do grupo (**`Post-it`**) ou **segurando o `+`** no cabeçalho do grupo no celular.",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.22",
     "apkName": "AminimA-List-1.0.19.apk",
     "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.19/AminimA-List-1.0.19.apk",
     "size": 4827687,
     "sha256": "966a7be8a9535889ec7720c8e4c57915ec6b2c101af95af3859ddb8c0f292c52",
-    "webBundleName": "AminimA-List-web-1.0.21.zip",
-    "webBundleUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.21/AminimA-List-web-1.0.21.zip",
-    "webBundleSize": 1381562,
-    "webBundleSha256": "489bb805d1c361d31662a68b3976f177971f57642251492eb0dd154a6a796be1",
+    "webBundleName": "AminimA-List-web-1.0.22.zip",
+    "webBundleUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.22/AminimA-List-web-1.0.22.zip",
+    "webBundleSize": 1381606,
+    "webBundleSha256": "7d619e94902ae3bafd30b01b35b832589f1c75b25c2047ebbac569e6ccb16f34",
     "minNativeVersionCode": 119
   }
 }

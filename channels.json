@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:16:49.233Z",
+  "updatedAt": "2026-12-27T12:51:25.022Z",
   "desktop": {
     "version": "1.0.13",
     "tag": "v1.0.13",
@@ -13,14 +13,19 @@
     "sha256": "1e0d251d97a8f6873e423fed73c32c49d2fb8060598da5c6a1dffe9c64a708ff"
   },
   "mobile": {
-    "version": "1.0.18",
-    "tag": "v1.0.18",
-    "publishedAt": "2026-12-27T12:16:49.233Z",
-    "notes": "## [1.0.18] - 2026-12-27 (Android)\n### Atualização Ativa com Confirmação & Fluxo `Reconectar`\n- **Confirmação ativa de atualizações (`AppUpdatePromptModal`):** ao detectar nova versão, o app abre um diálogo claro com destaques da versão e botões **Depois** / **Atualizar agora**, acompanhando o download em tempo real.\n- **Detecção imediata e limpeza de pacotes antigos:** consulta priorizada pela API do GitHub (com fallback automático para CDN), checagem ao retornar ao app ou recuperar conexão e validação/limpeza de APKs antigos no cache do Android.\n- **Sincronização `Reconectar` no celular (`UserMenu`):** sessões expiradas na nuvem exibem o selo **Reconectar** (em vez de `Erro` genérico), abrindo diretamente a opção de entrar novamente sem perder dados locais.",
-    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.18",
-    "apkName": "AminimA-List-1.0.18.apk",
-    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.18/AminimA-List-1.0.18.apk",
-    "size": 4823086,
-    "sha256": "cc144dca027f11ec0af0b844ebaf9d1db2aaa8e0caebff30e6875501a0c8f7b1"
+    "version": "1.0.19",
+    "tag": "v1.0.19",
+    "publishedAt": "2026-12-27T12:51:25.022Z",
+    "notes": "## [1.0.19] - 2026-12-27 (Android)\n### Atualizações Instantâneas Dentro do App (Sem Telas do Sistema)\n- **Motor OTA nativo no Android (`OtaBundleManager`):** novas versões do app passam a ser baixadas, verificadas por **SHA-256** e aplicadas diretamente dentro do AminimA List em ~1–2 segundos — **sem abrir o instalador do Android e sem a tela de verificação de segurança da Xiaomi**.\n- **Rollback automático de segurança:** caso um pacote web falhe ao iniciar após uma atualização, o app reverte automaticamente para a versão anterior sem perder nenhum dado local.\n- **Pacote ~3× menor:** atualizações de interface e recursos baixam apenas o pacote web compacto (~1,3 MB) em vez do APK inteiro.",
+    "releaseUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/tag/v1.0.19",
+    "apkName": "AminimA-List-1.0.19.apk",
+    "apkUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.19/AminimA-List-1.0.19.apk",
+    "size": 4827687,
+    "sha256": "966a7be8a9535889ec7720c8e4c57915ec6b2c101af95af3859ddb8c0f292c52",
+    "webBundleName": "AminimA-List-web-1.0.19.zip",
+    "webBundleUrl": "https://github.com/conexaolinksc-hub/aminima-list-releases/releases/download/v1.0.19/AminimA-List-web-1.0.19.zip",
+    "webBundleSize": 1380418,
+    "webBundleSha256": "4ea78f7f1f859f04c73ad75094624465361ca6217a39b19cb6ef9e3366b7d911",
+    "minNativeVersionCode": 119
   }
 }
